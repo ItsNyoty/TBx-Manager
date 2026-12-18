@@ -95,7 +95,7 @@ export default class CloseDiscussion extends TaskItemController {
 		}
 
 		const updated_top = xfd_close_top;
-		const updated_section = updated_top + "\n" + section_content + "\n" + xfd_close_bottom + trailing_su;
+		const updated_section = "\n" + updated_top + "\n" + section_content + "\n" + xfd_close_bottom + trailing_su;
 
 		return {
 			section: this.model.discussion.sectionNumber,
